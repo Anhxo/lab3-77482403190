@@ -18,7 +18,7 @@ module mul16 #(
     input logic [W-1:0] b,
     // phia ket qua
     output logic             resp_valid,
-    gnput  logic            resp_ready,
+    input  logic            resp_ready,
     output logic   [2*W-1:0]   p
 );
     // TODO (lab bo nhan): kieu enum cho 3 trang thai, bien state va state_next
