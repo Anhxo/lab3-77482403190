@@ -1,7 +1,7 @@
-# Lab 3 - Nguyễn Vỹ Thiên Long - 77482403190 abc
+# Lab 3 - Nguyễn Vỹ Thiên Long - 77482403190 - repo bo nhan
 
 Repo `lab3-<MSSV>`: Lab 3, sau đó dùng tiếp cho các lab bộ nhân. Đặc tả: `doc/dac-ta.md`.
-# Lab 3 - Nguyễn Vỹ Thiên Long - 77482403190 - repo bo nan
+
 | Thư mục | Nội dung |
 |---|---|
 | `rtl/` | mã RTL (chỉ mã tổng hợp được) |
