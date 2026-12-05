@@ -1,4 +1,4 @@
-# Bộ nhân mul16 – Nguyễn Vỹ Thiên Long, 77482403190
+# Lab 3 - Nguyễn Vỹ Thiên Long - 77482403190 abc
 
 Repo `lab3-<MSSV>`: Lab 3, sau đó dùng tiếp cho các lab bộ nhân. Đặc tả: `doc/dac-ta.md`.
 # Lab 3 - Nguyễn Vỹ Thiên Long - 77482403190 - repo bo nan
